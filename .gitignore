@@ -1,0 +1,10 @@
+fonts/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+public/fonts/
+tmp/
+*.tsbuildinfo
+*.log

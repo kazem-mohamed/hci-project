@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" role="img" aria-labelledby="title">
+  <title id="title">Campus Flow logo on a dark background</title>
+  <path d="M45.8 16.5A24 24 0 1 0 45.8 47.5" fill="none" stroke="#ededf3" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M24 24.5h23M24 34h18" fill="none" stroke="#ededf3" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="47" cy="47" r="4" fill="#5266eb"/>
+  <text x="78" y="48" fill="#ededf3" font-family="Inter,Arial,sans-serif" font-size="41" font-weight="600" letter-spacing="-2.5">campus<tspan font-weight="400">flow</tspan></text>
+</svg>

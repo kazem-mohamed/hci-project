@@ -1,0 +1,26 @@
+:root{
+  --scroll-track:color-mix(in srgb,var(--bg) 88%,var(--panel));
+  --scroll-thumb:color-mix(in srgb,var(--action) 36%,var(--line));
+  --scroll-thumb-hover:color-mix(in srgb,var(--action) 68%,var(--line));
+}
+
+.modal-frame,.search-modal-results,.select-menu,.advanced-search-tabs{
+  --scroll-track:var(--panel);
+}
+
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-track{background:var(--scroll-track);border-radius:999px}
+*::-webkit-scrollbar-thumb{min-height:34px;border:2px solid var(--scroll-track);border-radius:999px;background:var(--scroll-thumb);transition:background-color .2s}
+*::-webkit-scrollbar-thumb:hover{background:var(--scroll-thumb-hover)}
+*::-webkit-scrollbar-thumb:active{background:var(--action)}
+*::-webkit-scrollbar-corner{background:var(--scroll-track)}
+*::-webkit-scrollbar-button{display:none;width:0;height:0}
+
+@supports (-moz-appearance:none){
+  *{scrollbar-width:thin;scrollbar-color:var(--scroll-thumb) var(--scroll-track)}
+}
+
+@media (pointer:coarse){
+  *::-webkit-scrollbar{width:6px;height:6px}
+  *::-webkit-scrollbar-thumb{border-width:1px}
+}
