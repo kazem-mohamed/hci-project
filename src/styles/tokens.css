@@ -1,0 +1,18 @@
+@font-face{font-family:'Thmanyah Sans';src:url('/fonts/ThmanyahSans-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Thmanyah Sans';src:url('/fonts/ThmanyahSans-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Thmanyah Sans';src:url('/fonts/ThmanyahSans-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Thmanyah Sans';src:url('/fonts/ThmanyahSans-Black.woff2') format('woff2');font-weight:900;font-display:swap}
+:root{color-scheme:dark;--bg:#171721;--panel:#1e1e2a;--raised:#272735;--ink:#ededf3;--sub:#c3c3cc;--line:#4e4f5f;--action:#5266eb;--action-hover:#4354c8;--action-ink:#ffffff;--wash:#eef0fd;--lavender:#edecf9;--pale:#f7f6fd;--white:#ffffff;--font:'Inter Variable',Inter,Arial,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
+:root[data-theme="light"]{color-scheme:light;--bg:#f7f6fd;--panel:#ffffff;--raised:#edecf9;--ink:#272735;--sub:#535461;--line:#c3c3cc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--font);-webkit-font-smoothing:antialiased}
+html[lang="ar"] body{font:400 16px/1.65 'Thmanyah Sans',Arial,sans-serif}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:disabled{cursor:not-allowed}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+::selection{background:var(--action);color:#ffffff}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
